@@ -1,7 +1,7 @@
 ## Problemas-ICC
 #Explicación de los problemas de ICC
 
-Antes que nada me gustaría aclarar que no pude hacerlos todos por mi cuenta  , en algunos vi tutoriales , leí de como funcionaban ciertas cosas en java o me apoye de Ia , igualmente intenté comprenderlos lo más que pude lañas explicación son con mis propias palabras así que estaré mal en alguna seguramente.
+Antes que nada me gustaría aclarar que no pude hacerlos todos por mi cuenta  , en algunos vi tutoriales , leí de como funcionaban ciertas cosas en java o me apoye de Ia , igualmente intenté comprenderlos lo más que pude las explicaciónes son con mis propias palabras así que estaré mal en alguna seguramente.
 
 1.El problema me pide encontrar 2 numeros en un arreglo que sumados me den el target al que queremos llegar, para esto utilice 2 ciclos for siendo posiciones disntintas entre si del mismo arreglo y al final la condicon if los suma y si llegan a ser el mismo que el target regresa las posiciones de i y j, el if suma el valor de las posiciones hasta que llegue a ser el mismo valor que target , si es que los valores sumados no coinciden con tartget ,los ciclos continuan hasta que lo encuentren una vez encontrado regresan los valores en forma de arreglo y return termina el problema.
 
